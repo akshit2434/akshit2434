@@ -1,57 +1,22 @@
-# Akshit Singh
+<a href="https://neyven.com"><img src="assets/hero.svg" width="100%" alt="Akshit Singh, founder of Neyven"></a>
 
-Building Neyven.
+I run [Neyven](https://neyven.com), a custom software studio: one founder-PM and a crew of AI agents. Teams get working software in 3 to 6 weeks, and they own the code and the data.
 
-I work on AI workflows, web systems, internal tools, automation, and product experiments that usually start from a messy real-world workflow.
+Before Neyven I was CTO of a startup, through to its exit. Most days now go to AI workflows, internal tools, automation and agent systems, including DevOS, the agent system I run my own work on. The rest goes to hackathons and the rover team, Team Vyomagami.
 
-Right now I am mostly focused on:
+<img src="assets/counters.svg" width="100%" alt="Contributions, active days, longest streak and public repositories">
 
-- AI-assisted business workflows
-- dashboards and internal tools
-- productized agency delivery
-- frontend systems with real interaction depth
-- agentic coding and workflow design
+### Selected work
 
-Still a CSE student at JIIT, but most of my learning happens through shipping, breaking, rebuilding, and doing client work.
+<a href="https://github.com/akshit2434/Iris"><img src="assets/work-1.svg" width="100%" alt="Iris: A conversation-first personal agent with memory and follow-ups."></a>
+<a href="https://github.com/akshit2434/pactline"><img src="assets/work-2.svg" width="100%" alt="Pactline: Plain-English deals, PayPal-held funds, payouts when proof clears."></a>
+<a href="https://github.com/akshit2434/click-task-factory"><img src="assets/work-3.svg" width="100%" alt="Click Task Factory: Generates graded coding tasks for testing AI agents."></a>
+<img src="assets/work-4.svg" width="100%" alt="KrishiRakshak AI: A voice-first farming companion that speaks Hinglish.">
+<a href="https://github.com/akshit2434/macos-on-web"><img src="assets/work-5.svg" width="100%" alt="macOS on Web: A macOS-style desktop, windows and apps, in the browser."></a>
+<a href="https://github.com/akshit2434/grupstudy-proof-of-work"><img src="assets/work-6.svg" width="100%" alt="GrupStudy: Shared focus rooms with ambient presence, not calls."></a>
 
-## Proof of work
-tho most stuff is private, here's some public repos
+### Stack
 
-### [macOS on Web](https://github.com/akshit2434/macos-on-web)
+TypeScript, React, Next.js, Convex, Supabase, Expo, Python, Playwright, and a lot of agents.
 
-macOS-style web simulator with draggable windows, bundled apps, custom games, local-first content, and optional Supabase event logging.
-
-Built to test frontend systems thinking: window focus, resizing, shell state, app state, game levels, media playback, and admin/event instrumentation inside one browser app.
-
-### [GrupStudy](https://github.com/akshit2434/grupstudy-proof-of-work)
-
-Guest-first shared focus room with ambient presence, timers, notes, a desktop companion pet, and a sprite pipeline.
-
-The product question was simple: can productivity feel social without turning into calls, Discord, or constant chat?
-
-### [Drink Water Pair Apps](https://github.com/akshit2434/drink-water-pair-apps)
-
-Tiny two-phone notification tool built with one Expo codebase, two Android app identities, manual token pairing, and direct Expo push notifications.
-
-Small project, but a useful reminder that not every personal workflow needs accounts, databases, or a backend.
-
-### [gemini-image-ts](https://github.com/akshit2434/gemini-image-ts)
-
-Minimal TypeScript client for Gemini web image generation experiments.
-
-### [GraphBot](https://github.com/akshit2434/GraphBot)
-
-Graph/query bot experiment built while learning agentic workflows, LangGraph, LangChain, Pydantic, and Python-based orchestration.
-
-### [Magifonts](https://github.com/akshit2434/magifonts)
-
-Old Telegram bot that created Android flashable font packages and was used by 4k+ Telegram users before I discontinued it.
-
-## Stack I use a lot
-
-TypeScript, React, Next.js, Tailwind CSS, Supabase, Convex, Expo, React Native, Electron, Python, Playwright, AI agents/workflows.
-
-## Links
-
-- LinkedIn: [linkedin.com/in/thesc1enceguy](https://www.linkedin.com/in/thesc1enceguy)
-- Email: [akshit2434@gmail.com](mailto:akshit2434@gmail.com)
+[neyven.com](https://neyven.com) &nbsp;&middot;&nbsp; [Work](https://neyven.com/work) &nbsp;&middot;&nbsp; [LinkedIn](https://www.linkedin.com/in/thesc1enceguy) &nbsp;&middot;&nbsp; [akshit2434@gmail.com](mailto:akshit2434@gmail.com) &nbsp;&nbsp; <img src="https://komarev.com/ghpvc/?username=akshit2434&label=profile%20views&color=0054F7&style=flat-square" alt="Profile views">
